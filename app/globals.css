@@ -1,0 +1,4 @@
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,sans-serif;background:#F5F6FD;color:#1B1846}
+main{max-width:400px;margin:48px auto;padding:24px;background:#fff;border-radius:16px;box-shadow:0 8px 30px #2b1f7a1a}
+h1{color:#5B3DF5;margin:0 0 4px}input,button{width:100%;padding:12px;margin-top:12px;border-radius:10px;border:1px solid #CFCDE8;font-size:16px}
+button{background:#5B3DF5;color:#fff;border:0;font-weight:600}button:disabled{opacity:.6}button.link{background:none;color:#4327D9}
